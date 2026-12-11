@@ -26,7 +26,7 @@ DuckPad has no ads, analytics or third-party libraries that collect data.
 
 ## Contact
 
-Questions about this policy: open an issue at https://github.com/patotective43-glitch/duckpad/issues.
+Questions about this policy: open an issue at https://github.com/Ducktectif/duckpad/issues.
 
 ---
 
@@ -58,4 +58,4 @@ DuckPad no incluye publicidad, analítica ni bibliotecas de terceros que recojan
 
 ## Contacto
 
-Dudas sobre esta política: abre una incidencia en https://github.com/patotective43-glitch/duckpad/issues.
+Dudas sobre esta política: abre una incidencia en https://github.com/Ducktectif/duckpad/issues.

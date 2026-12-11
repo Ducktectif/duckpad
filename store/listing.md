@@ -54,7 +54,7 @@ Necesita Bluetooth LE en el móvil y en el PC. Código abierto (GPL-3.0). Sin an
 
 - **Category**: Tools.
 - **Data safety**: collects and shares no data. No Internet permission.
-- **Privacy policy**: https://github.com/patotective43-glitch/duckpad/blob/main/PRIVACY.md
+- **Privacy policy**: https://github.com/Ducktectif/duckpad/blob/main/PRIVACY.md
 - **Foreground service** (`connectedDevice`): keeps the Bluetooth link with the PC while the controller session is open; the user starts and ends it, and a notification offers End session. Play asks for a short video showing it.
 - **Bluetooth permissions** (`BLUETOOTH_ADVERTISE`, `BLUETOOTH_CONNECT`): advertise as a controller and accept the PC's connection. During a session the phone's Bluetooth name becomes "DuckPad" plus the device name, and the original name is restored afterwards.
 - **Content rating**: no sensitive content.
